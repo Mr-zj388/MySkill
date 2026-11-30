@@ -25,7 +25,7 @@ MySkill/
     ├── assets/
     │   ├── architecture.md      # 项目架构文档模板
     │   ├── conventions.md       # 项目开发规范模板
-    │   ├── motion-tokens.css    # 动效变量与“减少动态效果”适配
+    │   ├── motion-tokens.css    # 动效变量与“减少动态效果”示例
     │   └── eslint-boundaries.js # 分层边界检查示例（TypeScript / JavaScript）
     └── references/
         ├── project-bootstrap.md # 新项目起步流程

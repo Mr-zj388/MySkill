@@ -63,7 +63,7 @@ src/
 - 框架层一次建好首个功能要用的公共机制：统一响应输出、统一错误类型与全局错误处理（按接口约定输出）、logger、启动时校验的配置读取；后续模块直接使用。
 - 配置技术栈的标准格式化与 lint 工具（如 Prettier + ESLint、Ruff、gofmt + golangci-lint、Spotless + Checkstyle），把格式化检查、lint、类型检查、测试和构建写成项目脚本命令，并按[Git 规范](git-workflow.md)配置 `.gitignore`。
 - 每项关键状态与数据有明确归属；按框架既有方式组织存储，不为假想的数据库替换创建空接口层。
-- 前端先按[分层规则](layering.md)核对组件选型和复用。按首个功能需要建立设计变量，有动效时可从 [motion-tokens.css](../assets/motion-tokens.css) 改起。
+- 前端先按[分层规则](layering.md)核对组件选型和复用。按首个功能需要建立设计变量。涉及动效时，按[动效规范](motion.md)为项目选择适用的变量和实现。
 
 用现有工具链检查模块公开入口和项目实际采用的分层依赖方向。采用模板目录和文件后缀的 TypeScript 或 JavaScript 项目可从 [eslint-boundaries.js](../assets/eslint-boundaries.js) 改起，按模板标注的导入形式验证覆盖范围。其他技术栈沿用已有的导入限制或包可见性机制。记录自动检查覆盖不到的部分，并核对首个功能的实际依赖。
 

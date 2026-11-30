@@ -1,6 +1,6 @@
 /*
- * 动效变量：全项目只用这一组，组件和脚本只引用变量，不写死时长和曲线。
- * 每个变量用在哪类变化，见 modular-development 的 references/motion.md。
+ * 动效变量示例。名称、时长和曲线仅用于说明如何按交互用途组织变量。
+ * 实际实现按项目的设计约定编写。选用规则见 modular-development 的 references/motion.md。
  */
 :root {
   --motion-duration-instant: 100ms; /* 按下、悬停、焦点等即时反馈 */
@@ -13,8 +13,8 @@
 }
 
 /*
- * 减少动态效果：位移和缩放只写在 no-preference 条件里，系统开启“减少动态效果”时
- * 只剩透明度过渡。例如：
+ * 减少动态效果示例。位移过渡放在 no-preference 条件中，
+ * 系统开启“减少动态效果”时保留短时透明度过渡。
  *
  * .panel {
  *   transition: opacity var(--motion-duration-normal) var(--motion-ease-out);
